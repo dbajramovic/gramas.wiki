@@ -28,5 +28,5 @@ _Svi moduli su besplatni i open-source._
 ## 1. Sistemski modul
 Tipovi korisnika u sistemu:
 1. Neregistrovani korisnik (obični posjetilac na stranicu)
-2. Registrovani korisnik (omogućeje se pravljenje naloga za nabavku iz katologa)
-3. Administrator
+1. Registrovani korisnik (omogućeje se pravljenje naloga za nabavku iz katologa)
+1. Administrator
