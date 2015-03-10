@@ -41,3 +41,7 @@ Privilegije korisnika u sistemu su:
 ## 3. Modul kataloga kompanije
 
 ## 4. Modul kontakta sa kompanijom
+
+## 5. Modul korisnika
+
+## 6. Modul administratora
