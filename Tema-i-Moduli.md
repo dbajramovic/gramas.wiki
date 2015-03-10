@@ -26,7 +26,18 @@ _Svi moduli su besplatni i open-source._
 # Moduli
 ***
 ## 1. Sistemski modul
-Tipovi korisnika u sistemu:
-1. Neregistrovani korisnik (obični posjetilac na stranicu)
-1. Registrovani korisnik (omogućeje se pravljenje naloga za nabavku iz katologa)
-1. Administrator
+Tipovi korisnika u sistemu: 
+* Neregistrovani korisnik (obični posjetilac na stranicu)
+* Registrovani korisnik (omogućeje se pravljenje naloga za nabavku iz katolog
+* Administrator
+
+Privilegije korisnika u sistemu su:
+* Posjetilac (pogled na neinteraktivne dijelove stranice)
+* Korisnik (naručivanje)
+* Administrator (Pregled narudžbi i kontrola korisnika)
+
+## 2. Modul registracije i učlanjivanja
+
+## 3. Modul kataloga kompanije
+
+## 4. Modul kontakta sa kompanijom
