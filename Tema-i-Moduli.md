@@ -73,3 +73,26 @@ Administrator(Prodavac) ima pravo pristupa administratorskom panelu sistema, sa 
 * dodavanje akcija prodaje na naslovnu stranu
 * banovanje i skidanje bana za korisnika,
 * dodjele bodova aktivnosti za korisnika, Standardni korisnici mogu biti banovani tj. može im biti uskraćen pristup korištenju funkcija za registrirane korisnike. Administrator ne može banovati administratora. SuperAdmin može obrisati administratora.
+
+## 6. Feed modul
+Svi korisnici koji imaju odabrano primanje feed-a vijesti, prilikom kreiranja svake promo akcije od strane admina primaju na e-mail obavijest o tome.
+
+## 7. Modul za zahtjeve
+Registrovani korisnik(majstor) može odabrati odredjene artikle, i poslati upit za cijenom adminu. Pri tome ima mogucnost citanja starih zahtjeva i odgovora. Takodjer ima mogucnost postavljanja pitanja adminu i pregled svih svojih postavljenih pitanja i odgovora. Pitanje se sastoji od naslova, sadržaja pitanja i liste ključnih riječi(nije obavezno),te osnovni podaci o korisniku(Ime, prezime, email). Zahtjev se sastoji od odabranih artikala(korpa), datum i vrijeme, dodatni tekst(nije obavezno), te osnovni podaci o korisniku(Ime, prezime, email). Administrator može odgovoriti, obrisati pitanje ili zahtjev, obrisati odgovor. Naslov pitanja ima minimalnu dužinu od 10 a maksimalnu od 50 znakova. Sadržaji koje korisnici unose u sistem su tekstualni i maksimalna dužina im je 200 znakova. Odgovor se sastoji od sadržaja odgovora, i automatskim naslovom sa dodatkom: "ODG:".
+
+## 8. Modul pretrage
+Svi korisnici mogu koristiti funkciju pretraživanja kataloga proizvoda. Klikom na proizvod otvaraju se detalji o njemu. Pretraga se može obavljati po ključnim riječima imena proizvoda, vrstom djelatnosti ili putem datuma objave. Sistem prikazuje rezultate pretrage od najrelevantnijih prema manje relevantnim.
+
+## 9. Modul proizvoda
+Admin ima mogućnost da unosi proizvode u bazu, pri cemu bi se spasavanjem istih, odma osvježilo stanje svih kataloga na naslovnoj strani. 
+Unos novog artikla sadrži polja:
+* naziv
+* količina
+* dimenzije
+* šifra artikla
+* boja
+* opis artikla(za sta se najcesce koristi i sl.)
+* slika naslovna(300x300)
+* aktivan? Brisanje artikla automatski briše sve podatke o artiklu iz baze, dok "aktivan" trenutno zaledi prikaz istog artikla tako da se ostalim korisnicima ne vidi na naslovnoj stranici. Pretraga artikala je moguca na isti način kao i na naslovnoj strani. Uredjivanje artikla omogucuje izmjenu svih unesenih polja.
+## 10. Modul akcije 
+Admin ima mogucnost kreiranja, brisanja, i pregled akcija. Unos nove akcije sadrzi polja:
