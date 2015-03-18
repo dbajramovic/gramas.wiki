@@ -94,5 +94,6 @@ Unos novog artikla sadrži polja:
 * opis artikla(za sta se najcesce koristi i sl.)
 * slika naslovna(300x300)
 * aktivan? Brisanje artikla automatski briše sve podatke o artiklu iz baze, dok "aktivan" trenutno zaledi prikaz istog artikla tako da se ostalim korisnicima ne vidi na naslovnoj stranici. Pretraga artikala je moguca na isti način kao i na naslovnoj strani. Uredjivanje artikla omogucuje izmjenu svih unesenih polja.
+
 ## 10. Modul akcije 
 Admin ima mogucnost kreiranja, brisanja, i pregled akcija. Unos nove akcije sadrzi polja:
