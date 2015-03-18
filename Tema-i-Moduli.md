@@ -35,7 +35,7 @@ Vrste korisnika u sistemu su:
 _(Napomena: Baza podataka dolazi sa ubačenim osnovnim admin podacima,tako da je login moguć odmah. SuperAdmin će registrovati inače admine po potrebi.)_
 
 ## 2. Modul registracije
- Posjetioc stranice(neregistrovani korisnik) može se registrovati ili prijaviti se na sistem. Prilikom  registracije, posjetioc stranice unosi sljedeće podatke:
+Posjetioc stranice(neregistrovani korisnik) može se registrovati ili prijaviti se na sistem. Prilikom  registracije, posjetioc stranice unosi sljedeće podatke:
 * korisničko ime/email adresa,
 * ime
 * prezime
@@ -45,11 +45,31 @@ _(Napomena: Baza podataka dolazi sa ubačenim osnovnim admin podacima,tako da je
 * Prvi link je za potvrdu i aktivaciju registracije.(korisnički nalog se aktivira i korisnik se može prijaviti na sistem.)
 * Drugi link je za pogrešnu prijavu registracije.(pri čemu se aktivira brisanje kreiranog naloga posjećivanjem ovog linka.) _(NAPOMENA: Moguće su još modifikacije po ovom pitanju jer je registracija jako osjetljiva za ovu kompaniju)_
 
-## 3. Modul Učlanjivanja (login)
+## 3. Modul učlanjivanja (login)
 Ako je korisnik registrovan, onda ima mogućnost da se prijavi na sistem uz pomoć svog korisničkog imena i passworda. U suprotnom moze samo pregledavati sadržaj na stranicama bez cijena. U slučaju da zaboravi šifru, korisnik može resetovati password. (na zahtjev za resetovanjem, šalje se e-mail koji sadrži link za potvrdu resetovanja passworda pri cemu unosi novu sifru kao prilikom registracije) Password se resetuje na način da se na zahtjev šalje email na korisnikovu email adresu. Banovani korisnik ne može se prijaviti na sistem. Korisnik koji nije potvrdio svoju registraciju ne može se prijaviti na sistem, a aktivacijski link istiće za 7 dana.
 
-## 4. Modul kontakta sa kompanijom
+## 4. Modul korisnika
+Registrovani korisnik(majstor) može koristiti funkcije uređivanja vlastitog profila(dodavanje novih informacija o djelatnosti kojom se bavi) kao i odjave sa sistema.
+Profil registriranog korisnika sadrži:
+* email/korisničko ime (neizmjenjiv),
+* korisničku šifru (neizmjenjiva),
+* korisnički opisni tekst (izmjenjiv),
+* vrsta zanata(izmjenjiv),
+* materijali od posebnog interesa(izmjenjiv),
+* radna iskustva u kompanijama(izmjenjiv),
+* slika(izmjenjiva)
+* opcija: primanje news feed-a za svaku promo akciju
+* opcija: primanje e-mail odgovora za svaki zahtjev Također ce imati historiju korisničke aktivnosti kao listu (pitanja i odgovori, zahtjevi za specijalnu cijenu). 
+Automatski podaci:
+* vrijeme posljednje prijave na sistem
+* dodijeljeni bodovi za kupovinu
+* broj postavljenih zahtjeva za cijenu(odražava aktivnost korisnika) Korisnički opisni tekstovi su dugi minimalno 2 a maksimalno 50 znaka. Automatski podaci su cjelobrojna vrijednost koja je određena na osnovu doprinosa korisnika zajednici. Izmjene na profilu se ne prihvataju dok korisnik ne odabere akciju "Spasi". Admin tip korisnika u sistemu moze jedino pregledavati profil svakog registriranog korisnika, dok oni međusobno ne mogu.
 
-## 5. Modul korisnika
-
-## 6. Modul administratora
+## 5. Modul administratora
+Administrator(Prodavac) ima pravo pristupa administratorskom panelu sistema, sa dodijeljenom i username-om sifrom za pristup. Administratorski dio sistema omogućava:
+* pregled korisničkih profila te njihovo pretraživanje, kao i pregled svih.
+* unos, brisanje, editovanje, pretragu proizvoda za katalog
+* unos, brisanje, editovanje, pretragu odgovora za zahtjeve za cijene
+* dodavanje akcija prodaje na naslovnu stranu
+* banovanje i skidanje bana za korisnika,
+* dodjele bodova aktivnosti za korisnika, Standardni korisnici mogu biti banovani tj. može im biti uskraćen pristup korištenju funkcija za registrirane korisnike. Administrator ne može banovati administratora. SuperAdmin može obrisati administratora.
