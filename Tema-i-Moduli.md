@@ -97,3 +97,13 @@ Unos novog artikla sadrži polja:
 
 ## 10. Modul akcije 
 Admin ima mogucnost kreiranja, brisanja, i pregled akcija. Unos nove akcije sadrzi polja:
+* slika
+* naslov
+* opis
+* od datuma
+* do datuma
+* poslati news feed
+* postaviti na naslovnu stranicu Nakon spasavanja akcije, admin ima mogucnost slanja iste putem news feed-a i na naslovnu stranicu. Na pregledu akcija moze izabrati koje zeli vidjeti na naslovnoj stranici.
+
+# Entity-Relationship dijagram
+ 
