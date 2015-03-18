@@ -26,19 +26,27 @@ _Svi moduli su besplatni i open-source._
 # Moduli
 ***
 ## 1. Sistemski modul
-Tipovi korisnika u sistemu: 
-* Neregistrovani korisnik (obični posjetilac na stranicu)
-* Registrovani korisnik (omogućeje se pravljenje naloga za nabavku iz katolog
-* Administrator
+Vrste korisnika u sistemu su: 
+* a. Neregistrovani 
+* b. Registrovani Privilegije registriranih korisnika u sistemu su: 
+  * a. Standardni korisnik (Majstori) 
+  * b. Administrator (Prodavači) 
+  * c.SuperAdmin (postavljanje admina) 
+_(Napomena: Baza podataka dolazi sa ubačenim osnovnim admin podacima,tako da je login moguć odmah. SuperAdmin će registrovati inače admine po potrebi.)_
 
-Privilegije korisnika u sistemu su:
-* Posjetilac (pogled na neinteraktivne dijelove stranice)
-* Korisnik (naručivanje)
-* Administrator (Pregled narudžbi i kontrola korisnika)
+## 2. Modul registracije
+ Posjetioc stranice(neregistrovani korisnik) može se registrovati ili prijaviti se na sistem. Prilikom  registracije, posjetioc stranice unosi sljedeće podatke:
+* korisničko ime/email adresa,
+* ime
+* prezime
+* o sebi(potrebno je radi lažnih profila)
+* kontakt telefon
+* password E-mail će se koristiti kao korisnička imena kako bi korisnik bio stalno u dodiru sa e-mailom i jer su  jedinstveni. Korisničke šifre su duge minimalno 6 znakova (maksimalno 16) i čuvaju se hashirane (Način TBD). Po uspješno obavljenoj registraciji sistem će novoregistriranom korisniku poslati email. Email će sadržavati dva linka:
+* Prvi link je za potvrdu i aktivaciju registracije.(korisnički nalog se aktivira i korisnik se može prijaviti na sistem.)
+* Drugi link je za pogrešnu prijavu registracije.(pri čemu se aktivira brisanje kreiranog naloga posjećivanjem ovog linka.) _(NAPOMENA: Moguće su još modifikacije po ovom pitanju jer je registracija jako osjetljiva za ovu kompaniju)_
 
-## 2. Modul registracije i učlanjivanja
-
-## 3. Modul kataloga kompanije
+## 3. Modul Učlanjivanja (login)
+Ako je korisnik registrovan, onda ima mogućnost da se prijavi na sistem uz pomoć svog korisničkog imena i passworda. U suprotnom moze samo pregledavati sadržaj na stranicama bez cijena. U slučaju da zaboravi šifru, korisnik može resetovati password. (na zahtjev za resetovanjem, šalje se e-mail koji sadrži link za potvrdu resetovanja passworda pri cemu unosi novu sifru kao prilikom registracije) Password se resetuje na način da se na zahtjev šalje email na korisnikovu email adresu. Banovani korisnik ne može se prijaviti na sistem. Korisnik koji nije potvrdio svoju registraciju ne može se prijaviti na sistem, a aktivacijski link istiće za 7 dana.
 
 ## 4. Modul kontakta sa kompanijom
 
