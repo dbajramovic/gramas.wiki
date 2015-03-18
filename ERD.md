@@ -1,0 +1,1 @@
+[slikaERD](https://github.com/dbajramovic/gramas/blob/master/ERD%20gramas.jpg?raw=true)
