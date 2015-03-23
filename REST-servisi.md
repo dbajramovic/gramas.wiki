@@ -5,9 +5,9 @@
 
 Rest servisi
 
-1. Admin_Kontroler
+# 1. Admin_Kontroler
 
-1.1. getAdmin
+## 1.1. getAdmin
     - vraća korisnika tipa administrator
     - zahtijeva administratorske privilegije 
     - putanja: /administrators/getAdmin/[user_id]
@@ -15,7 +15,7 @@ Rest servisi
     - tip metode: GET
     - vraća JSON
 
-1.2. getAdmins
+## 1.2. getAdmins
     - vraća sve korisnika tipa administrator
     - zahtijeva super-administratorske privilegije 
     - putanja: /administrators/getAdmins
