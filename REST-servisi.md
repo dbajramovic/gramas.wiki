@@ -1,7 +1,7 @@
-/*Diskutovati o razdvajanju tabela User i Admin u potpunosti (bez foreign keya)
+_Diskutovati o razdvajanju tabela User i Admin u potpunosti (bez foreign keya)
   Ukoliko servis zahtjeva super-administratorske privilegije, servis može uslužiti samo super-administratora. 
   Ukoliko servis zahtjeva administratorske privilegije, servis može uslužiti administratore i super-administratora. 
-  Ukoliko servis zahtjeva da je korisnik prijavljen na sistem, servis može uslužiti administratore i korisnike tipa User. */
+  Ukoliko servis zahtjeva da je korisnik prijavljen na sistem, servis može uslužiti administratore i korisnike tipa User._
 
 Rest servisi
 
